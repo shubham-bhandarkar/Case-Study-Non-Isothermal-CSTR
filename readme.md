@@ -1,4 +1,4 @@
-# 🔬 Nonlinear Dynamics & Bifurcation Analysis of a Non-Isothermal CSTR
+#  Nonlinear Dynamics & Bifurcation Analysis of a Non-Isothermal CSTR
 
 ##  Overview
   
